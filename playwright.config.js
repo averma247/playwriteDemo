@@ -31,7 +31,7 @@ export default defineConfig({
     browserName: 'chromium',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
-    headless: true
+    headless: false
   }
 
 });
